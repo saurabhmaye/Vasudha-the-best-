@@ -1,0 +1,140 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html>
+<head>
+    <title>Sasudha - Not My Twin But Basically My Twin 🫶</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #722F37;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .avocado {
+            position: fixed;
+            font-size: 40px;
+            animation: float 10s linear infinite;
+            opacity: 0.2;
+        }
+
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-10vh) rotate(360deg); }
+        }
+
+        .container {
+            padding: 50px 20px;
+        }
+
+        .box {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px auto;
+            max-width: 600px;
+        }
+
+        button {
+            background-color: white;
+            color: #722F37;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        button:hover {
+            background-color: #f2f2f2;
+        }
+
+        #noBtn {
+            position: absolute;
+        }
+
+        h1 {
+            font-size: 45px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Avocados -->
+    <div class="avocado" style="left:10%; animation-delay: 0s;">🥑</div>
+    <div class="avocado" style="left:40%; animation-delay: 4s;">🥑</div>
+    <div class="avocado" style="left:70%; animation-delay: 8s;">🥑</div>
+
+    <div class="container">
+
+        <h1>Sasudha's Official Elite Website 🥑🫶</h1>
+
+        <div class="box">
+            <h2>Certified Titles 👑</h2>
+            <p>✔ Capybara Enthusiast 🦫</p>
+            <p>✔ Chaos Creator 😈</p>
+            <p>✔ Not My Twin… But Actually My Twin 🫶</p>
+        </div>
+
+        <div class="box">
+            <h2>Inside Joke Section 😂</h2>
+            <p><strong>Question:</strong> What helps you sleep at night?</p>
+            <button onclick="sleepAnswer()">Reveal Answer 👀</button>
+            <br><br>
+            <p><strong>Question:</strong> Who has a bigger heart?</p>
+            <button onclick="heartAnswer()">Reveal Scientific Truth 🧠</button>
+        </div>
+
+        <div class="box">
+            <h2>🏆 Sasudha Awards 🏆</h2>
+            <p>🥇 Best Photographer 📸</p>
+            <p>🥇 Best Tea Collector 🍵</p>
+            <p>🥇 Professional Chaos Lover 😈</p>
+            <p>🥇 Lifetime Achievement of Being Saurabh's Favourite 🫶</p>
+            <p>🥇 Best Knee & ACL Award 🦵🏆</p>
+        </div>
+
+        <div class="box">
+            <h2>Final Question 👀</h2>
+            <p>Is Saurabh your favourite twin? 🫶</p>
+            <p><em>Try pressing No 😌</em></p>
+            <button onclick="yesTwin()">Yes 🥑</button>
+            <button id="noBtn" onmouseover="moveButton()">No 🙈</button>
+        </div>
+
+    </div>
+
+    <script>
+        function sleepAnswer() {
+            alert("Answer: Late Night Games 🎮🌙");
+        }
+
+        function heartAnswer() {
+            alert("Saurabh ❤️ Because ChatGPT and science proved it 😌🧠");
+        }
+
+        function yesTwin() {
+            document.body.innerHTML = `
+                <h1 style="margin-top:200px;">
+                    Love you more than more than most 🫶❤️<br>
+                    From your favourite twin 😌
+                </h1>
+            `;
+        }
+
+        function moveButton() {
+            var button = document.getElementById("noBtn");
+            var x = Math.random() * (window.innerWidth - 100);
+            var y = Math.random() * (window.innerHeight - 50);
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
